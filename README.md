@@ -47,4 +47,6 @@ python generate_fireplace.py --username YOUR_USERNAME
 python generate_fireplace.py --username YOUR_USERNAME --links "Portfolio=https://example.com; YouTube=https://youtube.com/@YOUR_ID; GitHub"
 ```
 
+![Git Fireplace](https://raw.githubusercontent.com/ndthai0703/git-fireplace/main/fireplace.svg)
+
 Demo mode replaces generated content with sample data. MIT licensed.
