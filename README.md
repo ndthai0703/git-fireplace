@@ -3,11 +3,9 @@
 A 16-bit winter fireplace for your GitHub profile. One animated SVG, no external assets.
 
 <!-- fireplace:start -->
-![48 commits and 9 PRs in 7 days](./fireplace.svg)
+![21 commits and 0 PRs in 7 days](./fireplace.svg)
 
-[**LinkedIn**](https://www.linkedin.com/) · [**Instagram**](https://www.instagram.com/) · [**GitHub**](https://github.com/demo)
-
-<sub>Demo · synthetic activity</sub>
+[**LinkedIn**](https://www.linkedin.com/) · [**Instagram**](https://www.instagram.com/) · [**GitHub**](https://github.com/ndthai0703)
 <!-- fireplace:end -->
 
 ## Quick start
